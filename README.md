@@ -1,3 +1,3 @@
-## README.md
+## this is a README.md file.
 
-###### this repo contains (/ "will" contain) a lot of my past projects (after i have finished looking for them), which i must've created years ago. for now, it's only got one: my top songs project. it's just a list of my favourite songs of all time, made by me to brush up on my table-creating skills ;)
+###### this repo contains (/ "will" contain) a lot of my past projects (after i have finished looking for them), which i must've created years ago. for now, it's only got two: my top songs project and my journal-journey 🫡 the first is just a list of my favourite songs of all time, made by me to brush up on my table-creating skills (:p) and the second contains only a file with links to my journals (which are uploaded to 'notion'), created for my own benefit and practice. so, you must be logged in to MY notion account to view the internal links there. overall, that's what this big old repo does. more html files will be coming 🙏🏻
